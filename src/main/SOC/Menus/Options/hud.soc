@@ -276,13 +276,17 @@ HUDFEED
 	Text = HUD Feed
 	Tooltip = Show player events such as item hits on the hud.
 	Cvar = hudfeed
+HUDFEEDBACKGROUND
+	Text = HUD Feed Background
+	Tooltip = Show background on feed entries.
+	Cvar = hudfeed_background
 HUDFEEDPOS
 	Text = HUD Feed Position
 	Tooltip = Change the location of HUD Feed.
 	Cvar = hudfeedposition
 HUDFEEDGRADES
 	Text = Show Race Ranks in HUD Feed
-	Tooltip = Show ranks in HUD Feed at the end of races during ranked races.
+	Tooltip = Show ranks in feed entries at the end of races during ranked races.
 	Cvar = hudfeed_show_grades
 HUDFEEDDISPLAYTIME
 	Text = HUD Feed Display Time
@@ -298,11 +302,11 @@ HUDFEEDSHIFTTIME
 	Cvar = hudfeed_shifttime
 HUDFEEDFADEINSTART
 	Text = HUD Feed Fade In Start
-	Tooltip = How transparent hud feed starts at when fading in.
+	Tooltip = How transparent feed entries start at when fading in.
 	Cvar = hudfeed_fadeinstart
 HUDFEEDFADEOUTSTART
 	Text = HUD Feed Fade Out Start
-	Tooltip = How transparent hud feed starts at when fading out.
+	Tooltip = How transparent feed entries start at when fading out.
 	Cvar = hudfeed_fadeoutstart
 HUDFEEDSPACINGY
 	Text = HUD Feed Y Spacing
