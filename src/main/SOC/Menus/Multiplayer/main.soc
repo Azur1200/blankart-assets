@@ -1,3 +1,7 @@
+MenuItemStyle LASTSERVERSELECT
+Part 0
+# X scrolled by MR_TickLastServer
+
 MenuPanel MP_MAIN
 Items
 PLAYERSHEADER
@@ -21,7 +25,7 @@ STARTSERVER
 	OfsY = 2
 	Style = PATCHSTRING
 	Text = Internet/LAN...
-	Patch = (2-16 players)
+	Patch = (2-32 players)
 	Tooltip = Host a online server.
 	SubMenu = MP_SERVER
 OFFLINESERVER
@@ -39,10 +43,12 @@ BROWSER
 	Text = Internet server browser...
 	Tooltip = Browse the master server.
 	Call = MR_ConnectMenuModChecks
+	Argument = 0
 CONNECTLASTSERVER
-	Text = Join last server...
-	Tooltip = Connect to the last connected server.
-	Call = MR_ConnectLastServer
+	Text = Previously joined servers...
+	Tooltip = Connect to a previously joined server.
+	Call = MR_ConnectMenuModChecks
+	Argument = 1
 CONNECTIP
 	Text = Specify IPv4 address:
 	Cvar = dummyip
@@ -73,3 +79,19 @@ Panels
 MAIN : MP_MAIN
 	X = 42
 	Y = 30
+
+MenuPanel MP_LASTSERVER_MAIN
+Initializer = MP_PrepLastServerList
+TickRoutine = MP_TickLastServerList
+CursorOffset = -11
+ScrollHeight = 128
+LineHeight = 16
+	
+Menu MP_LASTSERVER
+Music = olmenu
+HeaderPic = M_MULTI
+Panels
+MAIN : MP_LASTSERVER_MAIN
+	X = 42
+	Y = 30
+
