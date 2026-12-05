@@ -320,10 +320,12 @@ HUDFEEDSCALE
 	Text = HUD Feed Scale
 	Tooltip = How big should the text inside entries be.
 	Cvar = hudfeed_scale
+	Argument = FRACUNIT/20
 HUDFEEDITEMSCALE
-	Text = HUD Feed Scale
+	Text = HUD Feed Icon Scale
 	Tooltip = How big should the icons inside entries be.
 	Cvar = hudfeed_itemscale
+	Argument = FRACUNIT/20
 MISCHEAD
 	OfsY = 10
 	Style = header
