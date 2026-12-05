@@ -1,7 +1,11 @@
 #version 120
 
 #define STARTMAP_FUDGE 1.06
+#ifdef SRB2_PALETTE_RENDERING
+#define SCALE_FUDGE 1.3
+#else
 #define SCALE_FUDGE 1.15
+#endif
 
 uniform vec2 scr_resolution;
 
