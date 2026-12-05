@@ -187,10 +187,9 @@ MenuPanel OP_VISUAL
 LineHeight = 10
 ScrollHeight = 134
 Items
-VHSPAUSE
-	Text = VHS Effect
-	Tooltip = Show a VHS-like effect when the game is paused or youre rewinding replays.
-	Cvar = vhspause
+ROTATIONHEAD
+	Style = header
+	Text = Rotation
 AFFINEPRESCALE
 	Text = Pre-Scale Sprites
 	Tooltip = Should affine-rendered sprites scale before rotating?
@@ -215,10 +214,24 @@ NULLTILT
 	Text = Null Drift Tilt
 	Tooltip = Rotate player sprites during a null drift.
 	Cvar = nulldrifttilt
-GRAVSTRECH
-	Text = Visual Streching
-	Tooltip = Visually strech the sprite while in the air.
-	Cvar = gravstretch
+ITEMVISUALHEAD
+	Style = header
+	Text = Items
+COLORFLAME
+	Text = Flame Stack Coloring
+	Tooltip = Change boost effect color based on sneaker stack count.
+	Cvar = kartstacking_colorflame
+COLORSNEAKER
+	Text = Colored Sneaker Trail
+	Tooltip = Sneaker trails are player colored.
+	Cvar = sneakertrailcolor
+BANANROTATE
+	Text = Rotate Bananas and Eggman on throw
+	Tooltip = Rotates the Eggman and Banana items on throw.
+	Cvar = bananthrowroll
+SALTYHEAD
+	Style = header
+	Text = Visual Hopping
 SALTYHOP
 	Text = Visual Hopping
 	Tooltip = Do a visual-only hop during drifts.
@@ -227,6 +240,17 @@ SALTYHOPSQUISH
 	Text = Visual Hopping Squish
 	Tooltip = When doing a visual hop, squish the player sprite
 	Cvar = hardcodehopsquish
+GAMEPLAYVISUALHEAD
+	Style = header
+	Text = Misc Gameplay Visuals
+VHSPAUSE
+	Text = VHS Effect
+	Tooltip = Show a VHS-like effect when the game is paused or youre rewinding replays.
+	Cvar = vhspause
+GRAVSTRECH
+	Text = Visual Streching
+	Tooltip = Visually strech the sprite while in the air.
+	Cvar = gravstretch
 DRIFTJITTER
 	Text = Drift Jitter
 	Tooltip = Jitter sprites using new skin format during drifts.
@@ -243,10 +267,6 @@ SPARKPULSE
 	Text = Driftspark Pulse
 	Tooltip = Size of drift spark pulse.
 	Cvar = driftsparkpulse
-COLORFLAME
-	Text = Flame Stack Coloring
-	Tooltip = Change boost effect color based on sneaker stack count.
-	Cvar = kartstacking_colorflame
 SPLASH
 	Text = Watertrail Effects
 	Tooltip = Change the style for the water trail effect.
@@ -256,7 +276,7 @@ FOLLOW
 	Tooltip = Disable the visibility of Followers.
 	Cvar = hidefollowers
 PFFADE
-	Text = Fade Players	Followers Near Camera
+	Text = Fade Players / Followers Near Camera
 	Tooltip = Fade players and their followers when they get too close to your camera.
 	Cvar = playerfade
 
