@@ -283,7 +283,7 @@ GROW_AIRSQUISH
 	Text = Air Squish
 	Tooltip = Allows Grow to squish other racers while mid-air.
 	Cvar = kartairsquish
-GROW_AIRSQUISH
+GROW_FLOATYSQUISH
 	Text = Floaty Squish
 	Tooltip = Makes players squished by Grow retain some of their speed.
 	Cvar = kartfloatysquish

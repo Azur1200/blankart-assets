@@ -230,6 +230,10 @@ BANANROTATE
 	Text = Spin Bananas and Eggman Monitors
 	Tooltip = Spins Eggman Monitors and Bananas when thrown.
 	Cvar = bananthrowroll
+BANANJITTER
+	Text = Jitter Bananas and Eggman Monitors
+	Tooltip = Jitter Eggman Monitors and Bananas when dragging too long.
+	Cvar = bananthrowroll
 SALTYHEAD
 	Style = header
 	Text = Visual Hopping
