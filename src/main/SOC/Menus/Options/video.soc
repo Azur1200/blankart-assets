@@ -16,9 +16,9 @@ RENDERER
 	Tooltip = Renderer to run game with.
 	Cvar = renderer
 HIGHRESHUDSCALE
-	Text = HUD Scaling (Highres Only)
-	Tooltip = At high resolutions, this adjusts the HUD's scale. Larger value = smaller HUD
-	Cvar = highreshudscale
+	Text = HUD Scaling
+	Tooltip = Adjusts the HUD's scale. Larger value = smaller HUD.
+	Cvar = hudscale
 COLORPRF
 	OfsY = 10
 	Text = Color Profile...
