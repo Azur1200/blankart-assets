@@ -7,31 +7,31 @@ HEADER
 TILTING
 	OfsY = 10
 	Text = Camera Tilting
-	Tooltip = Camera rotation during gameplay.
+	Tooltip = Allows the camera to roll along with the player.
 	Cvar = tilting
 NATURAL
 	Text = Natural Camera
-	Tooltip = Makes the camera zoom out as you pass your base speed.
+	Tooltip = Makes the camera zoom out further when going faster than base speed.
 	Cvar = naturalcamera
 P1CAMERA
 	OfsY = 10
 	Text = Player 1 Camera options...
-	Tooltip = Adjust Camera options of player 1.
+	Tooltip = Configure Player 1's Camera options.
 	Argument = 0
 	Submenu = OP_CAMERASETUP
 P2CAMERA
 	Text = Player 2 Camera options...
-	Tooltip = Adjust Camera options of player 2.
+	Tooltip = Configure Player 2's Camera options.
 	Argument = 1
 	Submenu = OP_CAMERASETUP
 P3CAMERA
 	Text = Player 3 Camera options...
-	Tooltip = Adjust Camera options of player 3.
+	Tooltip = Configure Player 3's Camera options.
 	Argument = 2
 	Submenu = OP_CAMERASETUP
 P4CAMERA
 	Text = Player 4 Camera options...
-	Tooltip = Adjust Camera options of player 4.
+	Tooltip = Configure Player 4's Camera options.
 	Argument = 3
 	Submenu = OP_CAMERASETUP
 
@@ -45,31 +45,31 @@ HEADER
 FLIPCAM
 	OfsY = 20
 	Text = Flipcam
-	Tooltip = Should the camera flip on gravity flipped sections?
+	Tooltip = Makes the camera flip along with the player.
 	Cvar = flipcam
 CAMFOV
 	Text = Camera FOV
-	Tooltip = Camera field of view.
+	Tooltip = Camera's horizontal field of view.
 	Argument = FRACUNIT
 	Cvar = fov
 CAMDISTANCE
 	Text = Camera Distance
-	Tooltip = Camera distance relative to the Player.
+	Tooltip = Distance of the Camera from the player.
 	Argument = FRACUNIT
 	Cvar = cam_dist
 CAMHEIGHT
 	Text = Camera Height
-	Tooltip = Height of the Camera.
+	Tooltip = Height of the Camera relative to the player.
 	Argument = FRACUNIT
 	Cvar = cam_height
 CAMSPEED
 	Text = Camera Speed
-	Tooltip = Speed of the Camera.
+	Tooltip = Vertical camera speed.
 	Cvar = cam_speed
 CHASECAM
 	OfsY = 5
 	Text = Third Person Camera
-	Tooltip = Toggle between Third or First Person camera.
+	Tooltip = Toggle between a Third Person or First Person camera.
 	Cvar = chasecam
 
 Menu OP_CAMERA

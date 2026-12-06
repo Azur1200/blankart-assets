@@ -5,7 +5,7 @@ Items
 SETMODE
 	Style = VIDEOMODE
 	Text = Set Resolution...
-	Tooltip = Resolution game runs at.
+	Tooltip = Resolution the game displays at.
 	SubMenu = OP_VIDEOMODE
 FULLSCREEN
 	Text = Fullscreen
@@ -13,25 +13,25 @@ FULLSCREEN
 	Cvar = fullscreen
 RENDERER
 	Text = Renderer
-	Tooltip = Renderer to run game with.
+	Tooltip = Renderer used to display the game.
 	Cvar = renderer
 HIGHRESHUDSCALE
 	Text = HUD Scaling
-	Tooltip = Adjusts the HUD's scale. Larger value = smaller HUD.
+	Tooltip = Adjusts the HUD's scale. Larger values shrink the HUD.
 	Cvar = hudscale
 	Argument = FRACUNIT/20
 COLORPRF
 	OfsY = 10
-	Text = Color Profile...
-	Tooltip = Adjust the color profile of the game's display.
+	Text = Colour Profile...
+	Tooltip = Adjust the colour profile of the game's display.
 	SubMenu = OP_VIDCOLORPROFILE
 SHOWFPS
 	Text = Show FPS
-	Tooltip = Show current game framerate.
+	Tooltip = Display the game's framerate.
 	Cvar = showfps
 VSYNC
 	Text = Vertical Sync
-	Tooltip = Sync game framerate to refresh rate of monitor.
+	Tooltip = Sync rendering to the display's refresh rate.
 	Cvar = vid_wait
 FPSCAP
 	Text = FPS Cap
@@ -39,32 +39,32 @@ FPSCAP
 	Cvar = fpscap
 VISUAL
 	Text = Visual Effects...
-	Tooltip = Adjust Visual Graphic effects.
+	Tooltip = Adjust visual effects.
 	SubMenu = OP_VISUAL
 DRAWDIST
 	OfsY = 10
 	Text = Draw Distance
-	Tooltip = How far away objects are drawn.
+	Tooltip = Maximum distance for rendering objects.
 	Cvar = drawdist
 DRAWDISTPRECIP
 	Text = Weather Draw Distance
-	Tooltip = How far away weather is drawn.
+	Tooltip = Maximum distance for rendering weather.
 	Cvar = drawdist_precip
 SKYBOX
 	Text = Skyboxes
-	Tooltip = Toggle being able to see the sky.
+	Tooltip = Toggle rendering 3D skyboxes.
 	Cvar = skybox
 SECBRIGHT
 	Text = Sector Brightness
-	Tooltip = Raises the minimum brightness for sectors.
+	Tooltip = Raises the minimum sector brightness.
 	Cvar = r_secbright
 PARALLEL
 	Text = Parallel Software
-	Tooltip = Run Software in parallel for performance boost.
+	Tooltip = Run the Software renderer in parallel for a performance boost.
 	Cvar = parallelsoftware
 OPENGL
 	Text = OpenGL Options...
-	Tooltip = Options for OpenGL renderer.
+	Tooltip = Options for the OpenGL renderer.
 	SubMenu = OP_OPENGL
 
 MenuPanel VIDEOMODE_LIST
@@ -127,11 +127,11 @@ ScrollHeight = 130
 Items
 MODELS
 	Text = 3D Models
-	Tooltip = Use 3D models.
+	Tooltip = Use 3D models for objects.
 	Cvar = gr_models
 MODELINTERPOLATION
 	Text = Model Interpolation
-	Tooltip = Determines how models interpolate. Set to "Sometimes" for best results.
+	Tooltip = Determines how model animations interpolate. Set to "Sometimes" for best results.
 	Cvar = gr_modelinterpolation
 MODELLIGHTING
 	Text = Model Lighting
@@ -143,7 +143,7 @@ SHADERS
 	Cvar = gr_shaders
 PALRENDER
 	Text = Palette Rendering
-	Tooltip = Recreates the look of software mode.
+	Tooltip = Recreates the look of software mode's smaller palette.
 	Cvar = gr_paletteshader
 PALRENDERDEPTH
 	Text = Palette Depth
@@ -151,7 +151,7 @@ PALRENDERDEPTH
 	Cvar = gr_palettedepth
 LIGHTDITHER
 	Text = Light Dithering
-	Tooltip = Attempts to make lighting appear smoother by dithering it.
+	Tooltip = Makes lighting appear smoother using dithering.
 	Cvar = gr_lightdithering
 TEXTUREDEPTH
 	OfsY = 10
@@ -160,7 +160,7 @@ TEXTUREDEPTH
 	Cvar = scr_depth
 FILTERING
 	Text = Texture Filter
-	Tooltip = Filter to use on textures.
+	Tooltip = Texture filter mode to use on rendered textures.
 	Cvar = gr_filtermode
 ANISOTROPIC
 	Text = Anisotropic
@@ -169,11 +169,11 @@ ANISOTROPIC
 BILLBOARDING
 	OfsY = 10
 	Text = Sprite Billboarding
-	Tooltip = Should sprites always face the camera?
+	Tooltip = Make sprites always face the camera.
 	Cvar = gr_spritebillboarding
 SHEARING
 	Text = Software Perspective
-	Tooltip = Recreates the look of software mode camera perspective.
+	Tooltip = Recreates the look of software mode's camera perspective.
 	Cvar = gr_shearing
 ADVANCEDHEAD
 	OfsY = 10
@@ -181,7 +181,7 @@ ADVANCEDHEAD
 	Text = Advanced
 SCREENTEXTURES
 	Text = Screen Textures
-	Tooltip = Disabling improves performance but breaks effects and fullscreen scaling.
+	Tooltip = Enables advanced display compositing. Comes with a performance cost.
 	Cvar = gr_screentextures
 
 MenuPanel OP_VISUAL
@@ -193,7 +193,7 @@ ROTATIONHEAD
 	Text = Rotation
 AFFINEPRESCALE
 	Text = Pre-Scale Sprites
-	Tooltip = Should affine-rendered sprites scale before rotating?
+	Tooltip = Use standard affine transformations on sprites. Applies scale before rotation.
 	Cvar = affineprescale
 AFFINEMOSAIC
 	Text = Mosaic Filter (Software Only)
@@ -201,7 +201,7 @@ AFFINEMOSAIC
 	Cvar = affinemosaic
 FAKEROLLANGLE
 	Text = Simulate Legacy Rotations
-	Tooltip = Forces rotated sprites to use a set number of angles, instead of rotating smoothly.
+	Tooltip = Forces rotated sprites to use a constrained set of angles.
 	Cvar = fakerollangle
 SLOPEROLL
 	Text = Sprite Slope Tilt
@@ -219,16 +219,16 @@ ITEMVISUALHEAD
 	Style = header
 	Text = Items
 COLORFLAME
-	Text = Flame Stack Coloring
-	Tooltip = Change boost effect color based on sneaker stack count.
+	Text = Flame Stack Colouring
+	Tooltip = Change boost effect colour based on sneaker stack count.
 	Cvar = kartstacking_colorflame
 COLORSNEAKER
-	Text = Colored Sneaker Trail
-	Tooltip = Sneaker trails are player colored.
+	Text = Coloured Sneaker Trail
+	Tooltip = Sneaker trails are player coloured.
 	Cvar = sneakertrailcolor
 BANANROTATE
-	Text = Rotate Bananas and Eggman on throw
-	Tooltip = Rotates the Eggman and Banana items on throw.
+	Text = Spin Bananas and Eggman Monitors
+	Tooltip = Spins Eggman Monitors and Bananas when thrown.
 	Cvar = bananthrowroll
 SALTYHEAD
 	Style = header
@@ -246,15 +246,15 @@ GAMEPLAYVISUALHEAD
 	Text = Misc Gameplay Visuals
 VHSPAUSE
 	Text = VHS Effect
-	Tooltip = Show a VHS-like effect when the game is paused or youre rewinding replays.
+	Tooltip = Render a VHS-like effect when the game is paused or a replay is being rewound.
 	Cvar = vhspause
 GRAVSTRECH
 	Text = Visual Streching
-	Tooltip = Visually strech the sprite while in the air.
+	Tooltip = Visually strech the sprite while mid-air.
 	Cvar = gravstretch
 DRIFTJITTER
 	Text = Drift Jitter
-	Tooltip = Jitter sprites using new skin format during drifts.
+	Tooltip = Jitter sprites using the new skin style while drifting.
 	Cvar = driftjitter
 DRIFTEFX
 	Text = Drift Effects
@@ -274,11 +274,11 @@ SPLASH
 	Cvar = kartsplashefx
 FOLLOW
 	Text = Hide Followers
-	Tooltip = Disable the visibility of Followers.
+	Tooltip = Disable rendering Followers.
 	Cvar = hidefollowers
 PFFADE
 	Text = Fade Players / Followers Near Camera
-	Tooltip = Fade players and their followers when they get too close to your camera.
+	Tooltip = Fade players and their followers when they would obstruct vision.
 	Cvar = playerfade
 
 MenuPanel OP_VIDCOLORPROFILE

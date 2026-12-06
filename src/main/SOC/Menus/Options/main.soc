@@ -10,37 +10,37 @@ CONTROLS
 VIDEO
 	OfsY = 10
 	Text = Video Options...
-	Tooltip = Modify visual and performance options.
+	Tooltip = Configure visual and performance options.
 	Submenu = OP_VIDEO
 SOUND
 	Text = Sound Options...
-	Tooltip = Modify audio and audio effect options.
+	Tooltip = Configure audio and audio effect options.
 	Submenu = OP_SOUND
 HUD
 	OfsY = 10
 	Text = HUD Options...
-	Tooltip = Modify HUD options.
+	Tooltip = Configure HUD options.
 	Submenu = OP_HUD
 CAMERA
 	Text = Camera Options...
-	Tooltip = Modify Player camera options.
+	Tooltip = Configure Player camera options.
 	Submenu = OP_CAMERA
 GAMEPLAY
 	Text = Gameplay Options...
-	Tooltip = Modify gameplay options.
+	Tooltip = Configure gameplay options.
 	Submenu = OP_GAME
 SERVER
 	Text = Server Options...
-	Tooltip = Modify online server options.
+	Tooltip = Configure online server options.
 	Submenu = OP_SERVER
 DATA
 	OfsY = 10
 	Text = Data Options...
-	Tooltip = Modify or delete various types of data.
+	Tooltip = Configure or delete game data.
 	Submenu = OP_DATA
 CUSTOM
 	Text = Custom Options...
-	Tooltip = Custom options for Addons.
+	Tooltip = Addons' custom options.
 	Submenu = OP_CUSTOM
 MANUAL
 	OfsY = 10
@@ -48,7 +48,7 @@ MANUAL
 	Tooltip = Learn the basics of play!
 	SubMenu = HELP
 KARTCREDITS
-	Text = Play Kart Credits
+	Text = Play SRB2Kart Credits
 	Tooltip = See who made SRB2Kart.
 	Call = MR_Credits
 EXTRAREDITS

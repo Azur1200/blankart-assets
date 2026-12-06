@@ -9,43 +9,43 @@ NAME
 ITEMLIST
 	OfsY = 4
 	Text = Item Roll Tracker
-	Tooltip = Display a list of all players' item rolls during the intermission.
+	Tooltip = Display players' item rolls during the intermission.
 	Cvar = kartitemlist
 INTERTIME
 	Text = Intermission Timer
-	Tooltip = Length of intermission after races.
+	Tooltip = Set the length of the intermission between games.
 	Cvar = inttime
 ROLLTIME
 	Text = Item Roll List Timer
-	Tooltip = Length of the "item rolls" segment of the intermission.
+	Tooltip = Set the length of the "item rolls" segment of the intermission.
 	Cvar = rolltime
 RANKGRAPHTIME
 	Text = Rank Graph Timer
-	Tooltip = How long the game lets the rank score graph stay once it finishes.
+	Tooltip = Set how long the game displays the rank score graph once it finishes tallying.
 	Cvar = graphtime
 RANKSCORETIME
 	Text = Rank Comparison Timer
-	Tooltip = Length of the "comparison" segment of the intermission when ranked races are on.
+	Tooltip = Set the length of the "comparison" segment of the intermission when ranked races are on.
 	Cvar = rankscoretime
 ADVANCEMAP
 	Text = Map Progression
-	Tooltip = How the next map to be played is choosen.
+	Tooltip = Set how the next map to be played is chosen.
 	Cvar = advancemap
 VOTETIME
 	Text = Voting Timer
-	Tooltip = How long map voting is.
+	Tooltip = Set how long players have to vote for courses.
 	Cvar = votetime
 VOTEROWS
 	Text = Voting Row Amount
-	Tooltip = Maximum rows shown during voting.
+	Tooltip = Set the maximum rows shown during voting.
 	Cvar = votemaxrows
 VOTECHANGES
 	Text = Voting Rule Changes
-	Tooltip = How often should other gamemodes appear.
+	Tooltip = Set how often other game modes appear when voting.
 	Cvar = kartvoterulechanges
 VOTEENCORE
 	Text = Voting Encore Rules
-	Tooltip = How should encore function.
+	Tooltip = Set how courses appear as their Encore variants when voting.
 	Cvar = kartencorevotes
 MAXPLAYERS
 	OfsY = 10
@@ -62,7 +62,7 @@ DOWNLOADING
 	Cvar = downloading
 PAUSING
 	Text = Pause Permission
-	Tooltip = Who has permission to pause the server?
+	Tooltip = Set who has permission to pause the server.
 	Cvar = pausepermission
 MUTECHAT
 	Text = Mute All Chat

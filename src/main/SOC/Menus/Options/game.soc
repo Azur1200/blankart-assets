@@ -16,11 +16,11 @@ BOTOPTIONS
 	Submenu = OP_BLANKARTBOT
 RACESPEED
 	Text = Race Game Speed
-	Tooltip = Driving speed of game in race mode.
+	Tooltip = Driving speed in race mode.
 	Cvar = kartspeed
 BATTLESPEED
 	Text = Battle Game Speed
-	Tooltip = Driving speed of game in battle mode.
+	Tooltip = Driving speed in battle mode.
 	Cvar = kartbattlespeed
 FRANTICITEMS
 	Text = Frantic Items
@@ -28,7 +28,7 @@ FRANTICITEMS
 	Cvar = kartfrantic
 ENCORE
 	Text = Encore Mode
-	Tooltip = Mirror mode.
+	Tooltip = Flip courses and change visuals.
 	Cvar = kartencore
 NUMLAPS
 	OfsY = 10
@@ -37,28 +37,28 @@ NUMLAPS
 	Cvar = numlaps
 COUNTDOWN
 	Text = Exit Countdown Timer
-	Tooltip = Countdown for other players when people finish.
+	Tooltip = Set a timer for ending the race once a player finishes.
 	Cvar = countdowntime
 ELIMINATE
 	Text = Eliminate Last
-	Tooltip = Last explodes when the standings are complete.
+	Tooltip = Last place explodes when all other players finish.
 	Cvar = karteliminatelast
 TIMELIMIT
 	OfsY = 10
 	Text = Time Limit
-	Tooltip = Time limit for battle mode.
+	Tooltip = Time limit for Battle mode.
 	Cvar = timelimit
 NUMBUMPERS
 	Text = Starting Bumpers
-	Tooltip = Number of bumpers to start with in battle mode.
+	Tooltip = Number of bumpers to start with in Battle mode.
 	Cvar = kartbumpers
 KARMA
 	Text = Karma Comeback
-	Tooltip = Allow players to come back via karma in battle mode.
+	Tooltip = Allow players to come back via Karma SPBs in Battle mode.
 	Cvar = kartcomeback
 POWERLEVELS
-	Text = Track Power Levels
-	Tooltip = Use Power Levels instead of points.
+	Text = Power Level
+	Tooltip = Use players' Power Levels in the leaderboards instead of points.
 	Cvar = kartusepwrlv
 
 MenuPanel OP_BLANKARTGAME
@@ -75,15 +75,15 @@ RINGS
 	Cvar = kartrings
 PURPLEDRIFT
 	Text = Purple Drift
-	Tooltip = 4-Tier drift boost.
+	Tooltip = Adds a drift boost level at 300% drift charge!
 	Cvar = kartpurpledrift
 SLIPDASH
 	Text = Slipdash
-	Tooltip = Get better turning during a sliptide and a boost afterwards!
+	Tooltip = Increased turning rate when sliptiding, and grants a boost once performed!
 	Cvar = kartslipdash
 STACKING
 	Text = Boost Stacking
-	Tooltip = Allows boosts to combine to become stronger!
+	Tooltip = Combine speed boosts to further increase speed!
 	Cvar = kartstacking
 CHAINING
 	Text = Boost Chaining
@@ -91,35 +91,35 @@ CHAINING
 	Cvar = kartchaining
 CHAINOFFROAD
 	Text = Chain Offroad
-	Tooltip = Should extended sneakers mow offroad?
+	Tooltip = With Boost Chaining enabled, allows extended Sneaker boosts to cut offroad.
 	Cvar = kartchaining_chainoffroad
 SLOPEBOOST
 	Text = Slope Boost
-	Tooltip = When you go down slopes you go faster!
+	Tooltip = Grants extra speed when going down slopes!
 	Cvar = kartslopeboost
 DRAFTING
 	Text = Drafting
-	Tooltip = When you trail behind someone you get a speedboost!
+	Tooltip = Allows charging an extra boost when trailing behind opponents!
 	Cvar = kartdrafting
 AIRDROP
 	Text = Air Drop
-	Tooltip = When you brake in the air, you fall faster! Rings make it stronger.
+	Tooltip = Allows braking in the air to fall faster!
 	Cvar = kartairdrop
 AIRTHRUST
 	Text = Air Thrust
-	Tooltip = When you perform a drift boost in the air, you launch forwards!
+	Tooltip = Allows performing drift boosts mid-air!
 	Cvar = kartairthrust
 RECOVERYDASH
-	Text = Recovery Dash
-	Tooltip = When you hold ACCEL + BRAKE, you resist offroad and charge a Recovery Dash!
+	Text = Recovery Spin
+	Tooltip = Allows holding ACCEL + BRAKE to cut offroad and charge a Recovery Dash!
 	Cvar = kartrecoverydash
 KEEPSTUFF
 	Text = Keep Stuff
-	Tooltip = When you respawn, you retain power items such as Invincibility and Grow!
+	Tooltip = When you respawn, you retain positive status effects!
 	Cvar = kartkeepstuff
 BLAN_ITEMSETTINGS
 	Text = Item Settings...
-	Tooltip = Customize certain items as you see fit.
+	Tooltip = Configure the properties of items.
 	Submenu = OP_BLANITEMSETTINGS
 BLAN_RANKSETTINGS
 	Text = Rank Settings...
@@ -131,19 +131,19 @@ QOLHEAD
 	Text = Quality of Life
 BUMPSPARK
 	Text = Bump Spark
-	Tooltip = Decide what happens when you hit a wall while drifting.
+	Tooltip = Configure the behaviour of drift charge loss after bumping walls.
 	Cvar = kartbumpspark
 BUMPSPRING
 	Text = Bump Spring
-	Tooltip = Maintain pogospring state after wallbump.
+	Tooltip = Allows maintaining Pogo Spring state after bumping walls.
 	Cvar = kartbumpspring
 ANTIBUMP
 	Text = Anti-Bump
-	Tooltip = Prevent player-on-player collisions for some time at race start.
+	Tooltip = Disable player-on-player collisions for some time at race start.
 	Cvar = kartantibump
 ITEMLITTER
 	Text = Item Litter
-	Tooltip = Players drop orbiting/trailing items on the track when hit.
+	Tooltip = Make players drop equipped items onto the course when hit.
 	Cvar = kartitemlitter
 ITEMPUSHING
 	Text = Item Pushing
@@ -151,15 +151,15 @@ ITEMPUSHING
 	Cvar = kartitempush
 PLAYERBUMP
 	Text = Player Bump Setting
-	Tooltip = Change how players collide with one another.
+	Tooltip = Configure how players collide with one another.
 	Cvar = playerbump
 SOFTBUMP
 	Text = Soft Player Bump
-	Tooltip = Reduce the impulse caused by player-on-player bumps.
+	Tooltip = Reduce the impulse caused by player-on-player collisions.
 	Cvar = kart_softbump
 TRAILSLOWDOWN
 	Text = Trailing Item Slowdown
-	Tooltip = When on, trailing an item behind you will eventually slow you down.
+	Tooltip = Makes equipping a trailing item slow players down after a while.
 	Cvar = trailslow
 WATERBRICKS
 	Text = Waterskip Prevention
@@ -167,7 +167,7 @@ WATERBRICKS
 	Cvar = kartwaterskiplock
 PANELCOLLISION
 	Text = Panel Collision
-	Tooltip = Adjusts how players collide with panels such as sneaker panels.
+	Tooltip = Configure how players collide with panels such as sneaker panels.
 	Cvar = panel_collidemode
 MISCHEAD
 	OfsY = 10
@@ -175,19 +175,19 @@ MISCHEAD
 	Text = Misc
 ITEMBREAKER
 	Text = Item Breaker
-	Tooltip = When in single player battle, Item Breaker will start.
+	Tooltip = Starting a Battle in single player will instead start an Item Breaker challenge.
 	Cvar = kartitembreaker
 RINGSTART
 	Text = Starting Rings
-	Tooltip = Amount of rings a player starts with when starting a game.
+	Tooltip = Configure how many rings players start with.
 	Cvar = kartringsstart
 RINGCAPMAX
 	Text = Maximum Rings
-	Tooltip = Maximum amount of rings a player can carry.
+	Tooltip = Configure the maximum amount of rings a player can carry.
 	Cvar = kartringsmax
 RINGCAPMIN
 	Text = Minimum Rings
-	Tooltip = Amount of rings a player can enter ring debt into.
+	Tooltip = Configure the amount of rings a player can enter ring debt into.
 	Cvar = kartringsmin
 
 MenuPanel OP_BLANKARTBOT
@@ -195,15 +195,15 @@ LineHeight = 10
 Items
 CAP
 	Text = Bot Cap
-	Tooltip = Add bots to the race until the player count reaches this value.
+	Tooltip = Adds bots until the player count reaches this value.
 	Cvar = kartbot_cap
 DIFFICULTY
 	Text = Bot Difficulty
-	Tooltip = How difficult should bots be? "Off" disables bots.
+	Tooltip = Configure bot difficulty. "Off" disables bots.
 	Cvar = kartbot
 MODIFIER
 	Text = Bot Modifier
-	Tooltip = This modifies the overall difficulty of bots.
+	Tooltip = Adjusts how easily bots gain and conserve speed.
 	Cvar = kartbot_modifiermax
 FORCERIVAL
 	Text = All Rivals
@@ -225,7 +225,7 @@ ORBIJAWZDMG
 	Cvar = orbijawzdamage
 ORBIJAWZSOFTDMG
 	Text = Soft Damage
-	Tooltip = Set the damage that piercing Orbinauts and Jawz do.
+	Tooltip = Set the damage that Orbinauts and Jawz do when piercing deflated Bubble Shields.
 	Cvar = orbijawzsoftdamage
 INVINHEAD
 	OfsY = 10
@@ -233,19 +233,19 @@ INVINHEAD
 	Text = Invincibility
 INVIN_SPD
 	Text = Speedboost
-	Tooltip = How fast do you want Invincibility to go?
+	Tooltip = Set the speed boost gained while under the effects of Invincibility.
 	Cvar = vanillaboost_invincibility_speedboost
 INVIN_ACL
 	Text = Accelboost
-	Tooltip = How fast do you want Invincibility to accelerate?
+	Tooltip = Set the acceleration boost gained while under the effects of Invincibility.
 	Cvar = vanillaboost_invincibility_accelboost
 INVIN_HDL
 	Text = Handleboost
-	Tooltip = How fast do you want Invincibility to turn?
+	Tooltip = Set the handling boost gained while under the effects of Invincibility.
 	Cvar = vanillaboost_invincibility_handleboost
 INVIN_STACKME
 	Text = Make Stackable
-	Tooltip = (With stacking enabled) Can boosts stack on top of Invincibility?
+	Tooltip = With Boost Stacking enabled, allows speed boosts to stack on top of Invincibility.
 	Cvar = vanillaboost_invincibility_stackable
 SMONITORHEAD
 	OfsY = 10
@@ -253,27 +253,27 @@ SMONITORHEAD
 	Text = S-Monitor
 SMONITORSTARTDISTANCE
 	Text = S-Monitor Start Distance
-	Tooltip = At this distance value, the S-Monitor is forced into a player's slot.
+	Tooltip = At this distance from the pack, forces an S-Monitor into a player's slot.
 	Cvar = smonitor_startdist
 SMONITORDECAYDISTANCE
 	Text = S-Monitor Decay Distance
-	Tooltip = At this distance value, the S-Monitor's time limit begins.
+	Tooltip = At this distance from the pack, starts the S-Monitor's time limit.
 	Cvar = smonitor_decaydist
 SMONITOR_SPD
 	Text = Speedboost
-	Tooltip = How fast do you want the S-Monitor to go?
+	Tooltip = Set the speed boost gained while under the effects of the S-Monitor.
 	Cvar = vanillaboost_smonitor_speedboost
 SMONITOR_ACL
 	Text = Accelboost
-	Tooltip = How fast do you want the S-Monitor to accelerate?
+	Tooltip = Set the acceleration boost gained while under the effects of the S-Monitor.
 	Cvar = vanillaboost_smonitor_speedboost
 SMONITOR_HDL
 	Text = Handleboost
-	Tooltip = How fast do you want the S-Monitor to turn?
+	Tooltip = Set the handling boost gained while under the effects of the S-Monitor.
 	Cvar = vanillaboost_smonitor_handleboost
 SMONITOR_STACKME
 	Text = Make Stackable
-	Tooltip = (With stacking enabled) Can boosts stack on top of the S-Monitor?
+	Tooltip = With Boost Stacking enabled, allows speed boosts to stack on top of the S-Monitor.
 	Cvar = vanillaboost_smonitor_stackable
 GROWHEAD
 	OfsY = 10
@@ -281,31 +281,35 @@ GROWHEAD
 	Text = Grow
 GROW_AIRSQUISH
 	Text = Air Squish
-	Tooltip = Should Grow be allowed to squish other racers mid-air?
+	Tooltip = Allows Grow to squish other racers while mid-air.
 	Cvar = kartairsquish
+GROW_AIRSQUISH
+	Text = Floaty Squish
+	Tooltip = Makes players squished by Grow retain some of their speed.
+	Cvar = kartfloatysquish
 BUBBLEHEAD
 	OfsY = 10
 	Style = header
 	Text = Bubble Shield
 BUBBLE_DEFENSE
 	Text = Inflated Damage Rate
-	Tooltip = At what rate should the Bubble Shield be damaged by when inflated?
+	Tooltip = Sets the rate of damage taken by the Bubble Shield while inflated.
 	Cvar = kartbubble_defense_damagerate
 BUBBLE_BOOST
 	Text = Pop to Boost
-	Tooltip = Should the Bubble Shield cause the user to recieve a boost when popped early?
+	Tooltip = Allows players to pop their Bubble Shield for a speed boost.
 	Cvar = kartbubble_boost_allow
 BUBBLE_IDLE
 	Text = Passive Defense
-	Tooltip = Should the Bubble Shield passively defend from attacks when not inflated?
+	Tooltip = Lets the Bubble Shield passively defend the user from attacks while deflated.
 	Cvar = kartbubble_defense_canidle
 BUBBLE_PIERCESHIELD
-	Text = Shield piercing
-	Tooltip = Should certain item interactions pierce the Bubble Shield?
+	Text = Shield Piercing
+	Tooltip = Makes certain item hits pierce Bubble Shields.
 	Cvar = kartbubble_pierceshield
 BUBBLE_REFLECTKILL
-	Text = Kill Reflected Items
-	Tooltip = Should the Bubble Shield kill certain reflected items?
+	Text = Destroy Deflected Items
+	Tooltip = Makes Bubble Shields destroy items on contact.
 	Cvar = kartbubble_killonreflect
 FLAMEHEAD
 	OfsY = 10
@@ -313,15 +317,15 @@ FLAMEHEAD
 	Text = Flame Shield
 FLAME_FASTFUEL
 	Text = Fast Fuel
-	Tooltip = Should the Flame Shield heat up faster in exchange for increased fuel consumption?
+	Tooltip = Makes the Flame Shield heat up faster by using more fuel.
 	Cvar = kartflame_fastfuel
 FLAME_OFFROAD
 	Text = Offroad Burn
-	Tooltip = Should the Flame Shield grant the user offroad resistance when overheating offroad?
+	Tooltip = Allows players overheating their Flame Shield to drive through offroad at their base speed.
 	Cvar = kartflame_offroadburn
 FLAME_SHOVE
 	Text = Attack Shoves
-	Tooltip = Should the Flame Shield's attack Shove players instead of causing Flip-Over damage?
+	Tooltip = Makes the Flame Shield shove players on contact instead of causing Flip-Over damage.
 	Cvar = kartflame_shove
 THUNDERHEAD
 	OfsY = 10
@@ -329,7 +333,7 @@ THUNDERHEAD
 	Text = Thunder Shield
 THUNDER_RADIUS
 	Text = AOE Attack Radius
-	Tooltip = How wide should the Thunder Shield's area-of-effect attack be?
+	Tooltip = Sets the radius of the Thunder Shield's area-of-effect attack.
 	Cvar = kartthunder_radius
 ATTRACTIONHEAD
 	OfsY = 10
@@ -337,7 +341,7 @@ ATTRACTIONHEAD
 	Text = Attraction Shield
 ATTRACTION_ASSIST
 	Text = Homing Attack Assist
-	Tooltip = How hard should the Attraction Shield's homing attack steer towards targets?
+	Tooltip = Sets how hard Attraction Shield's homing attack steers towards targets.
 	Cvar = kartattraction_assistpower
 ATTRACTION_AOEDMG
 	Text = AOE Attack Damage
@@ -345,11 +349,11 @@ ATTRACTION_AOEDMG
 	Cvar = kartattraction_aoedmg
 ATTRACTION_AOESHOVE
 	Text = AOE Attack Shove
-	Tooltip = Set the Shove impulse of the Attraction Shield's area-of-effect attack.
+	Tooltip = Set the shove impulse of the Attraction Shield's area-of-effect attack.
 	Cvar = kartattraction_aoeshove
 ATTRACTION_AOEEMP
 	Text = AOE Attack Item EMP
-	Tooltip = How long should the area-of-effect attack disable victims' items?
+	Tooltip = Set how long the Attraction Shield's area-of-effect attack disables victims' items.
 	Cvar = kartattraction_aoeemp
 
 MenuPanel OP_BLANRANKSETTINGS
@@ -362,7 +366,7 @@ RANK_TOGGLE
 	Cvar = raceranks
 INVIN_ACL
 	Text = Penalties
-	Tooltip = Do you want players to be penalized for certain actions?
+	Tooltip = Enables Rank penalties.
 	Cvar = racerankpenalties
 RANKBONUSHEAD
 	OfsY = 10
@@ -370,11 +374,11 @@ RANKBONUSHEAD
 	Text = Rank Bonuses
 INVIN_HDL
 	Text = Drift Bonus
-	Tooltip = Do you want players to earn points for drift-boosting?
+	Tooltip = Grants players Rank points for performing Drift Boosts.
 	Cvar = rank_driftbonus
 INVIN_STACKME
 	Text = Hit Bonus
-	Tooltip = Do you want players to earn points for hitting others?
+	Tooltip = Grants players Rank points for hitting others.
 	Cvar = rank_hitbonus
 RANKPTBALANCEHEAD
 	OfsY = 10
@@ -382,15 +386,15 @@ RANKPTBALANCEHEAD
 	Text = Rank Point Balance Adjustment
 RANKLAWNMOWERTICS
 	Text = Lawnmower Threshold
-	Tooltip = The time (in seconds) before the player is penalized for driving offroad.
+	Tooltip = Set the time (in seconds) players can drive offroad before being penalized.
 	Cvar = rank_lawnmowerthreshold
 RANKHAZARDMERCY
 	Text = Hazard Damage Threshold
-	Tooltip = How many times can players take damage from hazards before being penalized?
+	Tooltip = Set how many times players can take damage from hazards before being penalized.
 	Cvar = rank_hazardmercy
 RANKRESPAWNMERCY
 	Text = Respawn Threshold
-	Tooltip = How many times can players respawn before being penalized?
+	Tooltip = Set how many times players can respawn before being penalized.
 	Cvar = rank_respawnmercy
 RANKPOINTHEAD
 	OfsY = 10
@@ -398,55 +402,55 @@ RANKPOINTHEAD
 	Text = Rank Point Values
 RANKBESTPTS
 	Text = Highest Rank-score
-	Tooltip = The maximum points a player is able to earn. (97% of this score = P rank)
+	Tooltip = Set the maximum points players are able to earn. (97% of this score grants a Perfect)
 	Cvar = rank_highestscore
 RANKWORSTPTS
 	Text = Lowest Rank-score
-	Tooltip = The minimum points a player is able to earn.
+	Tooltip = Set the minimum points players are able to earn.
 	Cvar = rank_lowestscore
 RANKPARPTS
 	Text = Position Points
-	Tooltip = The most points earned per position. Recommended: 1.07x highest score.
+	Tooltip = Set the most points earned per position. Recommended: 1.07x highest score.
 	Cvar = rank_progressionpoints
 RANKFINISHBONUSPTS
 	Text = Finish Bonus Points
-	Tooltip = The points to reward struggling players with for placing high.
+	Tooltip = Set the points to reward struggling players with for placing high.
 	Cvar = rank_finishbonus
 RANKFINISHPENALTYPTS
 	Text = Finish Penalty Points
-	Tooltip = The points to deduct from leading players for placing low.
+	Tooltip = Set the points to deduct from high-scoring players for placing low.
 	Cvar = rank_finishpenalty
 RANKSPBATKPTS
 	Text = SPB-Attack Bonus Points
-	Tooltip = The points you earn over time for being chased by an SPB. More points for closer calls!
+	Tooltip = Set the points earned over time for being chased by an SPB. More points for closer calls!
 	Cvar = rank_spbtimepoints
 RANKGENERICPAR
 	Text = Generic Par-time
-	Tooltip = The time (in seconds) used for the SPB Bonus in non-waypointed maps.
+	Tooltip = Set the time (in seconds) used for the SPB Bonus in non-waypointed maps.
 	Cvar = rank_genericpartime
 RANKDRIFTPTS
 	Text = Drift Bonus Points
-	Tooltip = (With Drift Bonus enabled) The points you earn for performing drift boosts.
+	Tooltip = With Drift Bonus enabled, set the points earned for performing drift boosts.
 	Cvar = rank_driftboostpoints
 RANKHITCONFIRMPTS
 	Text = Hit Bonus Points
-	Tooltip = (With Hit Bonus enabled) The points you earn for hitting other players.
+	Tooltip = With Hit Bonus enabled, set the points earned for hitting players.
 	Cvar = rank_hitconfirmpoints
 RANKOFFROADDIV
 	Text = Offroad Penalty Divisor
-	Tooltip = The tic delay for each point lost for driving offroad past a grace period.
+	Tooltip = Set the tic delay for each point lost for driving offroad past the grace period.
 	Cvar = rank_offroad_divisor
 RANKWALLPTS
 	Text = Wall Penalty Points
-	Tooltip = The points you lose for running into walls above 75% speed.
+	Tooltip = Set the points lost for running into walls above 75% speed.
 	Cvar = rank_wallbonkpenalty
 RANKHAZARDPTS
 	Text = Hazard Penalty Points
-	Tooltip = The points you lose for taking damage from hazards past a threshold.
+	Tooltip = Set the points lost for taking damage from hazards past the threshold.
 	Cvar = rank_hazardpenalty
 RANKRESPAWNPTS
 	Text = Respawn Penalty Points
-	Tooltip = The points you lose for respawning past a threshold.
+	Tooltip = Set the points lost for respawning past the threshold.
 	Cvar = rank_respawnpenalty
 
 MenuPanel OP_MONITORTOGGLE

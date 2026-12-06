@@ -3,28 +3,28 @@ LineHeight = 10
 Items
 P1CONTROLS
 	Text = Player 1 Controls...
-	Tooltip = Setup player 1 controls.
+	Tooltip = Assign player 1's controls.
 	Argument = 0
 	SubMenu = OP_CHANGECONTROLS
 P2CONTROLS
 	Text = Player 2 Controls...
-	Tooltip = Setup player 2 controls.
+	Tooltip = Assign player 2's controls.
 	Argument = 1
 	SubMenu = OP_CHANGECONTROLS
 P3CONTROLS
 	Text = Player 3 Controls...
-	Tooltip = Setup player 3 controls.
+	Tooltip = Assign player 3's controls.
 	Argument = 2
 	SubMenu = OP_CHANGECONTROLS
 P4CONTROLS
 	Text = Player 4 Controls...
-	Tooltip = Setup player 4 controls.
+	Tooltip = Assign player 4's controls.
 	Argument = 3
 	SubMenu = OP_CHANGECONTROLS
 CONTROLPERKEY
 	OfsY = 10
-	Text = Controls per key
-	Tooltip = Allowed amount of controls per key.
+	Text = Actions per key
+	Tooltip = Amount of game actions allowed per key.
 	Cvar = controlperkey
 
 MenuPanel CHANGECONTROLSHINT
@@ -42,11 +42,11 @@ SETJOY
 	Style = JOYSTICKNAME
 	Text = Select Gamepad...
 	Argument = 0
-	Tooltip = Select your gamepad!
+	Tooltip = Select your gamepad.
 	SubMenu = OP_JOYSTICKSET
 LEDCOLOR
-	Text = LED Color
-	Tooltip = Decide what happens with LED colors on supported gamepads.
+	Text = LED Colour
+	Tooltip = Allow changing the gamepad's LED's colours on supported gamepads.
 	Cvar = gamepadled
 RUMBLE
 	Text = Rumble
@@ -54,15 +54,15 @@ RUMBLE
 	Cvar = rumble
 RUMBLESTR
 	Text = Rumble Strength
-	Tooltip = The strength of gamepad vibration.
+	Tooltip = Strength of the gamepad's vibration.
 	Cvar = rumblestrength
 TURNSMOOTHING
 	Text = Digital Turn Easing
-	Tooltip = Turn smoothing for non-analog turning.
+	Tooltip = Enable smoothing of turning inputs when using digital steering.
 	Cvar = turnsmoothing
 LITESTEER
 	Text = Digital Lite Steer
-	Tooltip = Allow digital users to do shallow turns by holding back.
+	Tooltip = Allow digital steering to do shallow turns by holding back.
 	Cvar = litesteer
 TILTCONTROL
 	Text = Tilt Steering
@@ -70,7 +70,7 @@ TILTCONTROL
 	Cvar = tiltcontrol
 DEFAULTS
 	Text = Reset to defaults
-	Tooltip = Set controls to default.
+	Tooltip = Reset controls to default settings.
 	Call = MR_ResetControls
 DEADZONEHEAD_
 DEADZONEHEAD
@@ -81,19 +81,19 @@ DEADZONEHEAD
 	Text = Deadzone
 XDEADZ
 	Text = X Deadzone
-	Tooltip = Minimum Range for analog x recognition.
+	Tooltip = Deadzone along the analogue stick's x axis.
 	Cvar = xdeadzone
 YDEADZ
 	Text = Y Deadzone
-	Tooltip = Minimum Range for analog y recognition.
+	Tooltip = Deadzone along the analogue stick's y axis.
 	Cvar = ydeadzone
 TDEADZ
 	Text = Trigger Deadzone
-	Tooltip = Minimum Range for analog trigger recognition.
+	Tooltip = Deadzone for analogue triggers.
 	Cvar = tdeadzone
 DEAZS
 	Text = Deadzone Style
-	Tooltip = Should deadzone function like SRB2Kart or Ring Racers.
+	Tooltip = Pick between SRB2Kart's or Ring Racers' deadzone style.
 	Cvar = deadzonestyle
 GAMEBUTTONS_
 GAMEBUTTONS
@@ -150,7 +150,7 @@ LOOKBACK
 HORNCODE
 	Argument = GC_HORNCODE
 	Text = Follower Horn
-	Tooltip = Bind honking your horn. Only works if you have a Follower with you.
+	Tooltip = Bind using your Follower's horn.
 	Call = MR_ChangeControl
 MISCBUTTONS_
 MISCBUTTONS
@@ -181,7 +181,7 @@ VIEWPOINT
 RESPAWN
 	Argument = GC_RESPAWN
 	Text = Respawn
-	Tooltip = Bind reespawning.
+	Tooltip = Bind respawning.
 	Call = MR_ChangeControl
 CAMRESET
 	Argument = GC_CAMRESET
@@ -191,32 +191,32 @@ CAMRESET
 CAMTOGGLE
 	Argument = GC_CAMTOGGLE
 	Text = Toggle Camera Perspective
-	Tooltip = Bind toggle between first and third-person perspective.
+	Tooltip = Bind toggling between first and third-person perspective.
 	Call = MR_ChangeControl
 CAMFREELOOK
 	Argument = GC_FREELOOK
-	Text = Use Vertical Freelook
-	Tooltip = Bind camera vertical freelook when held
+	Text = Use Freelook
+	Tooltip = Bind freelook
 	Call = MR_ChangeControl
 CAMFLICKSTICK_LEFT
 	Argument = GC_FLICKSTICK_LEFT
 	Text = Aim Camera Left
-	Tooltip = Bind manual left camera aiming.
+	Tooltip = Bind aiming the camera left.
 	Call = MR_ChangeControl
 CAMFLICKSTICK_RIGHT
 	Argument = GC_FLICKSTICK_RIGHT
 	Text = Aim Camera Right
-	Tooltip = Bind manual right camera aiming.
+	Tooltip = Bind aiming the camera right.
 	Call = MR_ChangeControl
 CAMFLICKSTICK_FORWARD
 	Argument = GC_FLICKSTICK_FORWARD
 	Text = Aim Camera Forward
-	Tooltip = Bind manual forward camera aiming.
+	Tooltip = Bind aiming the camera forward.
 	Call = MR_ChangeControl
 CAMFLICKSTICK_BACK
 	Argument = GC_FLICKSTICK_BACK
 	Text = Aim Camera Back
-	Tooltip = Bind manual back camera aiming.
+	Tooltip = Bind aiming the camera back.
 	Call = MR_ChangeControl
 PAUSE
 	Argument = GC_PAUSE
@@ -253,7 +253,7 @@ SPECTATORBUTTONS
 SPECTATE
 	Argument = GC_SPECTATE
 	Text = Become Spectator
-	Tooltip = Bind spectator switch.
+	Tooltip = Bind spectator viewpoint switching.
 	Call = MR_ChangeControl
 DIRECTOR
 	Argument = GC_DIRECTOR

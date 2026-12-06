@@ -3,24 +3,24 @@ LineHeight = 10
 Items
 SCREENSHOTS
 	Text = Screenshot Options...
-	Tooltip = Adjust the options of taking screenshots.
+	Tooltip = Configure screenshot options.
 	SubMenu = OP_SCREENSHOTS
 ADDONS
 	Text = Addon Options...
-	Tooltip = Adjust the settings of addon loading.
+	Tooltip = Congigure Addon options.
 	SubMenu = OP_ADDONS
 REPLAYS
 	Text = Replay Options...
-	Tooltip = Adjust replay options.
+	Tooltip = Configure replay options.
 	Submenu = MISC_REPLAYOPTIONS
 DISCORD
 	Text = Discord Options...
-	Tooltip = Adjust Discord options.
+	Tooltip = Configure Discord Rich Presence options.
 	Submenu = OP_DISCORD
 ERASE
 	OfsY = 10
 	Text = Erase Data...
-	Tooltip = Erase data of many types.
+	Tooltip = Erase game data.
 	Submenu = OP_ERASEDATA
 
 MenuPanel MISC_REPLAYOPTIONS
@@ -36,7 +36,7 @@ SYNCQUALITY
 	Cvar = netdemo_syncquality
 DATEFORMAT
 	Text = Replay Date Format
-	Tooltip = Change the format of which replay dates are displayed.
+	Tooltip = Change the display format of replay dates.
 	Cvar = netdemo_dateformat
 
 MenuPanel OP_SCREENSHOTS
@@ -45,7 +45,7 @@ LineHeight = 10
 Items
 LOCATION
 	Text = Storage Location
-	Tooltip = Location of screenshots.
+	Tooltip = Save location of new screenshots.
 	Cvar = screenshot_option
 FOLDER
 	Text = Custom Folder
@@ -116,15 +116,15 @@ LOCATION
 	Cvar = addons_option
 FOLDER
 	Text = Custom Folder
-	Tooltip = Path of custom folder.
+	Tooltip = Set the path of the addons folder.
 	Cvar = addons_folder
 USEHASH
 	Y = 48
 	Text = Identify addons via
-	Tooltip = How should addons be determined.
+	Tooltip = Contents matching method for addons.
 	Cvar = addons_md5
 SHOWALL
-	Text = Show unsupported file types
+	Text = Unsupported file types
 	Tooltip = Show unsupported file types.
 	Cvar = addons_showall
 SEARCHHEADER
@@ -133,11 +133,11 @@ SEARCHHEADER
 	Text = Search
 SEARCHTYPE
 	Text = Matching
-	Tooltip = Search type.
+	Tooltip = Addons searching type.
 	Cvar = addons_search_type
 SEARCHCASE
 	Text = Case-sensitive
-	Tooltip = Case use for searching.
+	Tooltip = Use case-sensitive for searching addons.
 	Cvar = addons_search_case
 
 MenuPanel OP_DISCORD
@@ -153,12 +153,12 @@ HEADER
 	Text = Rich Presence Settings
 STREAMER
 	Text = Streamer Mode
-	Tooltip = Hides certain discord info while streaming.
+	Tooltip = Hides some Discord information while streaming.
 	Cvar = discordstreamer
 ASKTOJOIN
 	OfsY = 10
 	Text = Allow Ask To Join
-	Tooltip = Allow being asked to join.
+	Tooltip = Allow game join requests.
 	Cvar = discordasks
 INVITES
 	Text = Allow Invites

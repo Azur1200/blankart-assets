@@ -123,11 +123,11 @@ CursorOffset = 1
 Items
 SPBTARGETTIME
 	Style = STATSAMOUNT
-	Text = Time being SPB target:
+	Text = Time as SPB target:
 SPINOUTTIME
 	Y = 10
 	Style = STATSAMOUNT
-	Text = Time spent in spinout:
+	Text = Time spent in spin-out:
 TOTALWINS
 	Y = 30
 	Style = STATSAMOUNT
