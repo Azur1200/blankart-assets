@@ -233,7 +233,7 @@ BANANROTATE
 BANANJITTER
 	Text = Jitter Bananas and Eggman Monitors
 	Tooltip = Jitter Eggman Monitors and Bananas when dragging too long.
-	Cvar = bananthrowroll
+	Cvar = bananadragjitter
 SALTYHEAD
 	Style = header
 	Text = Visual Hopping
