@@ -13,7 +13,7 @@ SOUNDVOLUME
 MUSIC
 	OfsY = 2
 	Text = Music
-	Tooltip = Turn Music effects on or off.
+	Tooltip = Turn Music on or off.
 	Cvar = music
 MUSICVOLUME
 	OfsY = -2
@@ -23,7 +23,7 @@ MUSICVOLUME
 REVERSE
 	OfsY = 2
 	Text = Reverse L/R Channels
-	Tooltip = Reverse left and right channels of audio.
+	Tooltip = Reverse left and right audio channels.
 	Cvar = stereoreverse
 #SURROUND
 #	Text = Surround Sound
@@ -31,7 +31,7 @@ REVERSE
 #	Cvar = surround
 3DSOUND
 	Text = 3D Sound
-	Tooltip = Toggle the usage of 3d Sound
+	Tooltip = Toggle the usage of "3D" Sound
 	Cvar = 3dsound
 SOUNDEFX
 	Text = Sound EFX
@@ -46,20 +46,20 @@ SOUNDTEST
 	OfsY = 5
 	Text = Sound Test
 	Cvar = soundtest
-	Tooltip = Testing sounds...
+	Tooltip = Test sound effect playback...
 	Call = MR_PlaySound
 MUSICTEST
 	Text = Music Test
-	Tooltip = Testing music...
+	Tooltip = Test music playback...
 	SubMenu = SR_SOUNDTEST
 MUSICUNFOCUSED
 	OfsY = 5
 	Text = Play Music While Unfocused
-	Tooltip = Should music play while the game is unfocused?
+	Tooltip = Let music playback continue while the game window is unfocused.
 	Cvar = playmusicifunfocused
 SOUNDUNFOCUSED
 	Text = Play SFX While Unfocused
-	Tooltip = Should sounds play while the game is unfocused?
+	Tooltip = Let sound effects play while the game window is unfocused.
 	Cvar = playsoundifunfocused
 RESTARTAUDIO
 	Text = Restart Audio System
@@ -84,11 +84,11 @@ FHORNS
 	Cvar = taunthorns
 HITEM
 	Text = HitEm Dialog
-	Tooltip = Globally play hurt sound of other player.
+	Tooltip = Globally play hurt sound of victims when hitting players.
 	Cvar = karthitemdialog
 POWERUPS
 	Text = Powerup Warning
-	Tooltip = Should the powerup warning be a sound effect or music?
+	Tooltip = Toggle between the use of music or sound effect for powerup warnings.
 	Cvar = kartinvinsfx
 INVINCIBILITY
 	Text = Invincibility Music
@@ -96,7 +96,7 @@ INVINCIBILITY
 	Cvar = supermusic
 INVINTHEMELENGTH
 	Text = Invin. Music Length
-	Tooltip = Change the length of Invincibility's music.
+	Tooltip = Change the music variation used for Invincibility.
 	Cvar = kartinvintheme
 GROW
 	Text = Grow Music
@@ -104,15 +104,15 @@ GROW
 	Cvar = growmusic
 RESETSPECIAL
 	Text = Reset Special Music
-	Tooltip = Should power item music reset after using another one.
+	Tooltip = Restart power item music from the beginning on each use.
 	Cvar = resetspecialmusic
 DRIFTSOUNDS
 	Text = New Drift Sounds
-	Tooltip = Toggle the new Driftboost sound effects.
+	Tooltip = Toggle the new Drift Boost sound effects.
 	Cvar = kartdriftsounds
 SNEAKERSTACK
 	Text = Sneaker Stack Sound
-	Tooltip = Play different sound when stacking sneakers.
+	Tooltip = Play a sound effect when stacking sneakers.
 	Cvar = kartstacking_sneakerstacksound
 MUSICRESYNC
 	OfsY = 10
@@ -125,11 +125,11 @@ RESYNCPOWERUPS
 	Cvar = music_resync_powerups_only
 DOPPLER
 	Text = Doppler
-	Tooltip = Adjust amount of doppler applied in game.
+	Tooltip = Adjust the intensity of the doppler effect in game.
 	Cvar = al_doppler
 SPEEDOFSOUND
 	Text = Speed of Sound
-	Tooltip = Adjust Speed of Sound used for 3D audio and doppler.
+	Tooltip = Change the value of the speed of sound used for 3D audio and doppler.
 	Cvar = al_speedofsound
 
 Menu OP_SOUND
