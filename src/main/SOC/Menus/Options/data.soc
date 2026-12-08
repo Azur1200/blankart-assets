@@ -42,6 +42,7 @@ DATEFORMAT
 MenuPanel OP_SCREENSHOTS
 Initializer = MP_ScreenshotOptions
 LineHeight = 10
+ScrollHeight = 134
 Items
 LOCATION
 	Text = Storage Location
@@ -74,11 +75,39 @@ WINDOWSIZE
 MOVIEHEADER
 	OfsY = 5
 	Style = header
-	Text = Movie Mode (F9)
-MOVIEMODE
+	Text = Movie Recorder Mode (F9)
+MOVIEDURATION
+	Text = Max Duration
+	Tooltip = Stop recording after specified time.
+	Cvar = movie_duration
+MOVIESIZE
+	Text = Max File Size (MB)
+	Tooltip = Stop recording when the movie reaches this size.
+	Cvar = movie_size
+MOVIERESOLUTION
+	Text = Resolution
+	Tooltip = Video resolution.
+	Cvar = movie_resolution
+MOVIEFPS
+	Text = Max FPS
+	Tooltip = Video framerate.
+	Cvar = movie_resolution
+MOVIEFPS
+	Text = Record Audio
+	Tooltip = Record audio.
+	Cvar = movie_sound
+MOVIESTATS
+	Text = Stats
+	Tooltip = Shows fps, duration and filesize of a movie in real-time.
+	Cvar = movie_showfps
+LOSSLESSHEADER
+	OfsY = 5
+	Style = header
+	Text = Lossless Recorder Mode (F10)
+LOSSLESSMODE
 	Text = Capture Mode
-	Tooltip = How movies are captured.
-	Cvar = moviemode_mode
+	Tooltip = How lossless files are captured.
+	Cvar = lossless_recorder
 GIFOPTIMIZE
 	Text = Region Optimizing
 	Tooltip = GIF optimization.
