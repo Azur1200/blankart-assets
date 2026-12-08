@@ -30,7 +30,7 @@ TUNING
 	Cvar = dummystats
 COLOR
 	Y = 152
-	Text = Color
+	Text = Colour
 	Cvar = dummycolor
 SPEEDBAR
 	X = 96
