@@ -228,10 +228,15 @@ SCREENSHOT
 	Text = Screenshot
 	Tooltip = Bind taking a screenshot.
 	Call = MR_ChangeControl
-RECORDGIF
-	Argument = GC_RECORDGIF
-	Text = Record GIF
-	Tooltip = Bind recording a GIF.
+STARTMOVIE
+	Argument = GC_STARTMOVIE
+	Text = Start Movie Recording
+	Tooltip = Bind recording a movie file.
+	Call = MR_ChangeControl
+STARTLOSSLESS
+	Argument = GC_STARTLOSSLESS
+	Text = Record Lossless Recording
+	Tooltip = Bind recording a lossless file.
 	Call = MR_ChangeControl
 SYSTEMMENU
 	Argument = GC_SYSTEMMENU
