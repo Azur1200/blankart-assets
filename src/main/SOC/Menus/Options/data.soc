@@ -116,6 +116,10 @@ GIFDOWNSCALE
 	Text = Downscaling
 	Tooltip = Should GIFs be downscaled?
 	Cvar = gif_downscale
+GIFDOWNSCALETO
+	Text = Downscale to...
+	Tooltip = What resolution do you want to downscale to?
+	Cvar = gif_downscale_to
 APNGMEMORY
 	Text = Memory Level
 	Tooltip = Amount of memory used by APNG movies 

@@ -169,6 +169,10 @@ PANELCOLLISION
 	Text = Panel Collision
 	Tooltip = Configure how players collide with panels such as sneaker panels.
 	Cvar = panel_collidemode
+RANDOMSTARTS
+	Text = Randomize Player starts
+	Tooltip = Toggle if player starts should be completely random.
+	Cvar = randomizeplayerstarts
 MISCHEAD
 	OfsY = 10
 	Style = header
@@ -225,7 +229,7 @@ ORBIJAWZDMG
 	Cvar = orbijawzdamage
 ORBIJAWZSOFTDMG
 	Text = Soft Damage
-	Tooltip = Set the damage that Orbinauts and Jawz do when piercing deflated Bubble Shields.
+	Tooltip = Set the damage that Orbinauts do when piercing inflated Bubble Shields.
 	Cvar = orbijawzsoftdamage
 INVINHEAD
 	OfsY = 10
@@ -291,6 +295,10 @@ BUBBLEHEAD
 	OfsY = 10
 	Style = header
 	Text = Bubble Shield
+BUBBLEHEALTH
+	Text = Initial Health
+	Tooltip = Sets the amount of health a Bubble Shield spawns with.
+	Cvar = kartbubble_health
 BUBBLE_DEFENSE
 	Text = Inflated Damage Rate
 	Tooltip = Sets the rate of damage taken by the Bubble Shield while inflated.
