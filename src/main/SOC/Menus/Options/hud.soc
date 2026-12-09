@@ -340,7 +340,7 @@ ACCELPROMPT
 	Cvar = showaccelprompt
 CHECK
 	Text = Show "CHECK"
-	Tooltip = Show the "CHECK" graphic when being trailed by anotehr player.
+	Tooltip = Show the "CHECK" graphic when being trailed by another player.
 	Cvar = kartcheck
 STATS
 	Text = Show Stats
@@ -477,6 +477,24 @@ HUDFEEDX
 HUDFEEDY
 	Text = HUD feed Y Offset
 	Cvar = hud_hudfeed_yoffset
+GPRANKX
+	Text = Race Rank X Offset
+	Cvar = hud_rank_yoffset
+GPRANKY
+	Text = Race Rank Y Offset
+	Cvar = hud_rank_yoffset
+GPRANKDIALX
+	Text = Race Rank X Offset (Dial Speedometer)
+	Cvar = hud_dialrank_yoffset
+GPRANKDIALY
+	Text = Race Rank Y Offset (Dial Speedometer)
+	Cvar = hud_dialrank_yoffset
+GPRANKBIGX
+	Text = Race Rank X Offset (Large Speedometer)
+	Cvar = hud_bigrank_yoffset
+GPRANKBIGY
+	Text = Race Rank Y Offset (Large Speedometer)
+	Cvar = hud_bigrank_yoffset
 
 Menu OP_HUD
 HeaderPic = M_HUD
