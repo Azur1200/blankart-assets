@@ -483,20 +483,20 @@ HUDFEEDY
 	Cvar = hud_hudfeed_yoffset
 GPRANKX
 	Text = GP Rank X Offset
-	Cvar = hud_rank_yoffset
+	Cvar = hud_rank_xoffset
 GPRANKY
 	Text = GP Rank Y Offset
 	Cvar = hud_rank_yoffset
 GPRANKDIALX
 	Text = GP Rank X Offset (Dial)
-	Cvar = hud_dialrank_yoffset
+	Cvar = hud_dialrank_xoffset
 GPRANKDIALY
 	Text = GP Rank Y Offset (Dial)
 	Cvar = hud_dialrank_yoffset
 GPRANKBIGX
 	Text = GP Rank X Offset (Large)
 	Tooltip = For the larger speedometers (Default and P-Meter).
-	Cvar = hud_bigrank_yoffset
+	Cvar = hud_bigrank_xoffset
 GPRANKBIGY
 	Text = GP Rank Y Offset (Large)
 	Tooltip = For the larger speedometers (Default and P-Meter).

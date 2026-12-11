@@ -263,6 +263,10 @@ SMONITORDECAYDISTANCE
 	Text = S-Monitor Decay Distance
 	Tooltip = At this distance from the pack, starts the S-Monitor's time limit.
 	Cvar = smonitor_decaydist
+SMONITOR_NODNF
+	Text = DNF Prevention
+	Tooltip = Timer for the S-Monitor to prevent an instant DNF (AKA "NO CONTEST") for last place.
+	Cvar = smonitor_dnfprevention
 SMONITOR_SPD
 	Text = Speedboost
 	Tooltip = Set the speed boost gained while under the effects of the S-Monitor.
