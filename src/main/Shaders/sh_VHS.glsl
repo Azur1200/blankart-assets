@@ -16,7 +16,7 @@ void main(void) {
 	vec2 uv = gl_TexCoord[0].st;
 	vec2 maxuv = scr_resolution / scr_tex_size;
 	float y = (1.0 - uv.y);
-	float ystep = floor(y * (800 / 2.0));
+	float ystep = floor(y * (800.0 / 2.0));
 	float rand = fract(sin((ystep + vhs_time) * 12.9898 + 78.233) * 43758.5453);
 
 	uv.x -= floor(rand * 128.0) / -22000.0;
