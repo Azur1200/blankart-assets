@@ -18760,3 +18760,67 @@ State S_NEOSPRING_SIDE
 SpriteName = SPR_NSPG
 SpriteFrame = 2
 Duration = -1
+
+# Green Grove
+
+State S_GREENGROVETURRET
+SpriteName = SPR_GGZT
+SpriteFrame = 0
+Duration = -1
+
+State S_GREENGROVEBULLET
+SpriteName = SPR_GGZB
+SpriteFrame = 0
+Duration = -1
+
+State S_GREENGROVETREE
+SpriteName = SPR_GGZU
+SpriteFrame = 0
+Duration = -1
+
+State S_GREENGROVEBUSH
+SpriteName = SPR_GGZV
+SpriteFrame = 0
+Duration = -1
+
+State S_GREENGROVEFLOWERHEAD
+SpriteName = SPR_GGZF
+SpriteFrame = FF_PAPERSPRITE
+Duration = -1
+
+State S_GREENGROVEFLOWERSTEM
+SpriteName = SPR_GGZF
+SpriteFrame = FF_PAPERSPRITE|B
+Duration = -1
+
+State S_GREENGROVETURRETGLOW
+SpriteName = SPR_GGTG
+SpriteFrame = FF_ANIMATE|FF_FULLBRIGHT|FF_ADD
+Duration = -1
+Var1 = 1
+Var2 = 2
+Next = S_GREENGROVETURRETGLOW
+
+State S_GREENGROVETURRETCHARGE
+SpriteName = SPR_GGTC
+SpriteFrame = FF_ANIMATE|FF_FULLBRIGHT
+Duration = -1
+Var1 = 1
+Var2 = 2
+Next = S_GREENGROVETURRETCHARGE
+
+# SRC Desert
+State S_STATESRC2
+SpriteName = SRC2
+SpriteFrame = A
+Duration = -1
+
+State S_STATESRC3
+SpriteName = SRC3
+SpriteFrame = A
+Duration = -1
+
+State S_STATESRC4
+SpriteName = SRC4
+SpriteFrame = A
+Duration = -1

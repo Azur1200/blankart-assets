@@ -8285,3 +8285,84 @@ SpawnHealth = 1
 Radius = 8*FRACUNIT
 Height = 8*FRACUNIT
 Flags = MF_NOCLIP|MF_NOCLIPHEIGHT|MF_NOGRAVITY|MF_SCENERY|MF_DONTENCOREMAP
+
+# Green Grove
+Mobj MT_GREENGROVETURRET
+MapThingNum = 5081
+SpawnState = S_GREENGROVETURRET
+SpawnHealth = 1000
+ReactionTime = 8
+Speed = 8
+Radius = 24*FRACUNIT
+Height = 102*FRACUNIT
+Mass = 16
+Flags = MF_SOLID|MF_NOGRAVITY|MF_DONTENCOREMAP
+
+Mobj MT_GREENGROVEBULLET
+MapThingNum = -1
+SpawnState = S_GREENGROVEBULLET
+SpawnHealth = 1000
+ReactionTime = 8
+Speed = 8
+Radius = 20*FRACUNIT
+Height = 19*FRACUNIT
+Mass = 16
+Flags = MF_SPECIAL|MF_NOCLIPHEIGHT|MF_NOGRAVITY|MF_DONTENCOREMAP
+
+Mobj MT_GREENGROVETREE
+MapThingNum = 5082
+SpawnState = S_GREENGROVETREE
+SpawnHealth = 1000
+ReactionTime = 8
+Speed = 8
+Radius = 11*FRACUNIT
+Height = 72*FRACUNIT
+Mass = 16
+Flags = MF_SOLID|MF_NOGRAVITY
+
+Mobj MT_GREENGROVEFLOWER
+MapThingNum = 5083
+SpawnState = S_INVISIBLE
+SpawnHealth = 1000
+ReactionTime = 8
+Speed = 8
+Radius = 2*FRACUNIT
+Height = 34*FRACUNIT
+Mass = 16
+Flags = MF_NOGRAVITY
+
+Mobj MT_GREENGROVEBUSH
+MapThingNum = 5085
+SpawnState = S_GREENGROVEBUSH
+SpawnHealth = 1000
+ReactionTime = 8
+Speed = 8
+Radius = 30*FRACUNIT
+Height = 56*FRACUNIT
+Mass = 16
+Flags = MF_NOGRAVITY
+
+# SRC Desert
+Mobj MT_SRCTREE2
+MapThingNum = 16920
+SpawnState = S_STATESRC2
+Radius = 32*FRACUNIT
+Height = 256*FRACUNIT
+Flags = MF_NOTHINK,MF_SOLID
+SpawnHealth = 1000
+
+Mobj MT_SRCTREE3
+MapThingNum = 16921
+SpawnState = S_STATESRC3
+Radius = 64*FRACUNIT
+Height = 32*FRACUNIT
+Flags = MF_NOTHINK,MF_NOGRAVITY
+SpawnHealth = 1000
+
+Mobj MT_SRCTREE4
+MapThingNum = 16922
+SpawnState = S_STATESRC4
+Radius = 32*FRACUNIT
+Height = 256*FRACUNIT
+Flags = MF_NOTHINK,MF_SOLID
+SpawnHealth = 1000
