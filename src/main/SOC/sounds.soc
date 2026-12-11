@@ -3642,6 +3642,41 @@ Priority = 64
 Flags = 48
 Caption = /
 
+Sound sfx_ktalk
+Priority = 64
+Flags = 48
+Caption = /
+
+Sound sfx_kfast
+Priority = 64
+Flags = 48
+Caption = /
+
+Sound sfx_kgood
+Priority = 64
+Flags = 48
+Caption = /
+
+Sound sfx_kdnf
+Priority = 64
+Flags = 48
+Caption = /
+
+Sound sfx_kcsel
+Priority = 64
+Flags = 48
+Caption = /
+
+Sound sfx_kidle1
+Priority = 64
+Flags = 48
+Caption = /
+
+Sound sfx_kidle2
+Priority = 64
+Flags = 48
+Caption = /
+
 # location for new sounds not in v1
 # yes I have to do this because people thought it would
 # be funny to use magic numbers in their maps......
@@ -3919,6 +3954,16 @@ Priority = 96
 Flags = 64
 Caption = Bouncy landing
 
+# BlanKart's new items
+# Egg Mine
+Sound sfx_bckuse
+Priority = 96
+Caption = Egg Brick Discarded
+
+Sound sfx_egrbhe
+Priority = 96
+Caption = Egg Mine Hit
+
 # Laps and Finish
 Sound sfx_nxtlap
 Priority = 64
@@ -3960,3 +4005,23 @@ Sound sfx_tcbdod
 Priority = 64
 Flags = 64
 Caption = Mini Dodges
+
+Sound sfx_conver
+Priority = 64
+Caption = /
+
+# Select sounds
+Sound sfx_kartse
+Priority = 48
+Flags = 65
+Caption = /
+
+Sound sfx_saddse
+Priority = 48
+Flags = 65
+Caption = /
+
+Sound sfx_stndse
+Priority = 48
+Flags = 65
+Caption = /

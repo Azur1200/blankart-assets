@@ -2418,6 +2418,17 @@ InvShade = 8
 ChatColor = V_LAVENDERMAP
 Accessible = 1
 
+# Blan-exclusive colors
+
+Color SKINCOLOR_LILY
+Name = Lily
+Ramp = 0,2,200,201,202,202,204,206,39,39,41,71,71,46,46,47
+InvColor = SKINCOLOR_TEA
+InvShade = 8
+ChatColor = V_PINKMAP
+Accessible = 1
+
+
 # Super Colors
 # Currently not implemented, using SRB2K's as a placeholder
 

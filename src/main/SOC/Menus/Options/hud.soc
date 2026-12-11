@@ -244,14 +244,18 @@ CHARACTERSELECTHEAD
 	OfsY = 10
 	Style = header
 	Text = Character Select
-CSSSTYLE
-	Text = Skin Select Menu
-	Tooltip = Use a different style of Skin Select.
-	Cvar = skinselectstyle
+# CSSSTYLE
+# 	Text = Skin Select Menu
+# 	Tooltip = Use a different style of Skin Select.
+# 	Cvar = skinselectstyle
 CSSSORT
-	Text = Skin Select Sorting
-	Tooltip = Changes the sorting order in the Grid Skin Select
+	Text = Character Sorting
+	Tooltip = Configure how the Character Select menu is sorted.
 	Cvar = skinselectsort
+VSSSORT
+	Text = Vehicle Sorting
+	Tooltip = Configure how the Vehicle Select menu is sorted.
+	Cvar = vehicleselectsort
 ITEMTIMERHEAD
 	OfsY = 10
 	Style = header
