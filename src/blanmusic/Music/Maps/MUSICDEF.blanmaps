@@ -1,0 +1,64 @@
+Lump EXOLAB
+Title = Exotic Laboratory
+Usage = Test Map
+Author = 3R2
+Source = Rabi-Ribi
+Volume = 235
+
+Lump GLFCTL
+Title = Get Out There And Golf!
+Usage = Test Map
+Author = SlappyHappy2000
+Source = Uncanny Cat Golf
+Volume = 195
+
+Lump GGRV1
+Title = Green Grove Zone, Act 1
+Usage = Green Grove Zone
+Author = Richard Jacques
+Source = Sonic 3D Blast (Saturn)
+Volume = 125
+
+Lump GGRV2
+Title = Green Grove Zone, Act 2
+Usage = Green Grove Zone (Alt. 1)
+Author = Richard Jacques
+Source = Sonic 3D Blast (Saturn)
+Volume = 125
+
+Lump GGRV3
+Title = The Air ... for Windy Valley
+Usage = Green Grove Zone (Alt. 2)
+Author = Jun Senoue
+Source = Sonic Adventure
+Volume = 125
+
+Lump GGRVE
+Title = It Doesn't Really Matter
+Usage = Green Grove Zone (Encore Mode)
+Author = Richard Jacques, TJ Davis
+Source = Metropolis Street Racer
+Volume = 225
+
+Lump SRC01
+Title = Conditioned Reflex (Arrange)
+Author = Takayuki Hijikata
+Source = Sega Rally Championship (Saturn)
+OriginalComposers = Takenobu Mitsuyoshi
+Volume = 130
+
+Lump SRC01E
+Title = Hyper Conditioned Reflex
+Author = Takenobu Mitsuyoshi
+Source = SEGA Rally 2006
+
+Lump SVCAAM
+Title = Flying Together
+Author = Firebird Phoenix
+Volume = 400
+
+Lump SVCAEM
+Title = Flying Together (edit)
+Author = NepDisk, ArcadeStriker
+OriginalComposers = Firebird Phoenix
+Volume = 400

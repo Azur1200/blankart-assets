@@ -377,7 +377,7 @@ Accessible = 1
 
 Color SKINCOLOR_YELLOW
 Name = Yellow
-Ramp = 0,80,81,82,83,73,84,74,64,65,66,67,68,69,70,71
+Ramp = 0,80,81,82,83,72,73,73,74,75,76,67,68,69,70,71
 InvColor = SKINCOLOR_AQUAMARINE
 InvShade = 8
 ChatColor = V_YELLOWMAP
@@ -2417,6 +2417,17 @@ InvColor = SKINCOLOR_SNOWMAN
 InvShade = 8
 ChatColor = V_LAVENDERMAP
 Accessible = 1
+
+# Blan-exclusive colors
+
+Color SKINCOLOR_LILY
+Name = Lily
+Ramp = 0,2,200,201,202,202,204,206,39,39,41,71,71,46,46,47
+InvColor = SKINCOLOR_TEA
+InvShade = 8
+ChatColor = V_PINKMAP
+Accessible = 1
+
 
 # Super Colors
 # Currently not implemented, using SRB2K's as a placeholder

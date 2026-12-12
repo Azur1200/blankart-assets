@@ -2706,6 +2706,39 @@ Priority = 64
 Sound sfx_kc6e
 Priority = 64
 
+# Rhythm Heaven Megamix (RHM)
+
+Sound sfx_rhmgug
+Priority = 64
+Caption = Gauge filling
+
+Sound sfx_rhmgus
+Priority = 64
+Caption = Gauge stopped
+
+Sound sfx_rhmrhi
+Priority = 64
+Caption = Rank: VERY good!!
+
+# Originally the "no miss" sound; used as a "good rank" sound here
+Sound sfx_rhmnms
+Priority = 64
+Caption = Rank: Good!
+
+Sound sfx_rhmrok
+Priority = 64
+Caption = Rank: OK
+
+Sound sfx_rhmrng
+Priority = 64
+Caption = Rank: Bad...
+
+# Dig Dug Arrangement (DDA)
+
+sound sfx_dda96
+Priority = 64
+Caption = Results blip
+
 # SRB2kart
 Sound sfx_slip
 Priority = 96
@@ -3609,6 +3642,41 @@ Priority = 64
 Flags = 48
 Caption = /
 
+Sound sfx_ktalk
+Priority = 64
+Flags = 48
+Caption = /
+
+Sound sfx_kfast
+Priority = 64
+Flags = 48
+Caption = /
+
+Sound sfx_kgood
+Priority = 64
+Flags = 48
+Caption = /
+
+Sound sfx_kdnf
+Priority = 64
+Flags = 48
+Caption = /
+
+Sound sfx_kcsel
+Priority = 64
+Flags = 48
+Caption = /
+
+Sound sfx_kidle1
+Priority = 64
+Flags = 48
+Caption = /
+
+Sound sfx_kidle2
+Priority = 64
+Flags = 48
+Caption = /
+
 # location for new sounds not in v1
 # yes I have to do this because people thought it would
 # be funny to use magic numbers in their maps......
@@ -3885,3 +3953,75 @@ Sound sfx_vclgna
 Priority = 96
 Flags = 64
 Caption = Bouncy landing
+
+# BlanKart's new items
+# Egg Mine
+Sound sfx_bckuse
+Priority = 96
+Caption = Egg Brick Discarded
+
+Sound sfx_egrbhe
+Priority = 96
+Caption = Egg Mine Hit
+
+# Laps and Finish
+Sound sfx_nxtlap
+Priority = 64
+Caption = Next Lap
+
+Sound sfx_finlap
+Priority = 64
+Caption = Final Lap!
+
+Sound sfx_rcefin
+Priority = 64
+Caption = FINISH!
+
+Sound sfx_cntdwn
+Priority = 64
+Caption = Countdown beep
+
+Sound sfx_cntdwg
+Priority = 64
+Caption = GO!
+
+Sound sfx_advsp
+Priority = 112
+Caption = Spring
+
+# Shove Sounds (Heaven Studio - Nail Carpenter)
+Sound sfx_nchmmw
+Priority = 96
+Flags = 64
+Caption = Weak Shove
+
+Sound sfx_nchmms
+Priority = 96
+Flags = 64
+Caption = Strong Shove
+
+# Mini Dodges (Heaven Studio - Trick on the Class)
+Sound sfx_tcbdod
+Priority = 64
+Flags = 64
+Caption = Mini Dodges
+
+Sound sfx_conver
+Priority = 64
+Caption = /
+
+# Select sounds
+Sound sfx_kartse
+Priority = 48
+Flags = 65
+Caption = /
+
+Sound sfx_saddse
+Priority = 48
+Flags = 65
+Caption = /
+
+Sound sfx_stndse
+Priority = 48
+Flags = 65
+Caption = /

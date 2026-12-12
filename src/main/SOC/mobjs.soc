@@ -43,6 +43,7 @@ AttackSound = sfx_thok
 PainState = S_KART_SPINOUT
 PainChance = MT_THOK
 DeathState = S_KART_DEAD
+XDeathState = S_KART_DNF
 Speed = 1
 Radius = 16*FRACUNIT
 Height = 48*FRACUNIT
@@ -4237,6 +4238,20 @@ Mass = 16
 Flags = MF_SPECIAL|MF_NOGRAVITY|MF_SCENERY
 RaiseState = S_EXTRALARGEBUBBLE
 
+# trap bubble
+Mobj MT_TRAPBUBBLE
+MapThingNum = 5080
+SpawnState = S_TRAPBUBBLE
+SpawnHealth = 1000
+ReactionTime = 8
+DeathState = S_TRAPBUBBLE_POP_1
+Speed = 128*FRACUNIT
+Radius = 28*FRACUNIT
+Height = 56*FRACUNIT
+DispOffset = 2
+Mass = 16
+Flags = MF_SPECIAL|MF_NOGRAVITY|MF_DONTENCOREMAP
+
 Mobj MT_WATERZAP
 SpawnState = S_WATERZAP
 SpawnHealth = 1000
@@ -6348,17 +6363,6 @@ DispOffset = 1
 Mass = 16
 Flags = MF_NOBLOCKMAP|MF_NOCLIP|MF_NOGRAVITY|MF_DONTENCOREMAP
 
-Mobj MT_BUBBLESHIELDTRAP
-SpawnState = S_BUBBLESHIELDTRAP1
-SpawnHealth = 1000
-ReactionTime = 8
-Speed = 128*FRACUNIT
-Radius = 28*FRACUNIT
-Height = 56*FRACUNIT
-DispOffset = 2
-Mass = 16
-Flags = MF_SPECIAL|MF_NOGRAVITY|MF_DONTENCOREMAP
-
 Mobj MT_BUBBLESHIELD_DEBRIS
 SpawnState = S_BUBBLEDEBRIS_1
 SpawnHealth = 1000
@@ -8171,7 +8175,7 @@ PainSound = sfx_spring
 Radius = 16*FRACUNIT
 Height = 32*FRACUNIT
 Damage = 36*FRACUNIT
-Flags = MF_SOLID|MF_SPRING|MF_NOGRAVITY
+Flags = MF_SOLID|MF_SPRING|MF_NOGRAVITY|MF_DONTENCOREMAP
 RaiseState = S_YHORIZ2
 
 Mobj MT_REDHORIZ
@@ -8182,7 +8186,7 @@ PainSound = sfx_spring
 Radius = 16*FRACUNIT
 Height = 32*FRACUNIT
 Damage = 72*FRACUNIT
-Flags = MF_SOLID|MF_SPRING|MF_NOGRAVITY
+Flags = MF_SOLID|MF_SPRING|MF_NOGRAVITY|MF_DONTENCOREMAP
 RaiseState = S_RHORIZ2
 
 Mobj MT_BLUEHORIZ
@@ -8193,7 +8197,7 @@ PainSound = sfx_spring
 Radius = 16*FRACUNIT
 Height = 32*FRACUNIT
 Damage = 11*FRACUNIT
-Flags = MF_SOLID|MF_SPRING|MF_NOGRAVITY
+Flags = MF_SOLID|MF_SPRING|MF_NOGRAVITY|MF_DONTENCOREMAP
 RaiseState = S_BHORIZ2
 
 # Diagonal and Horizontal Gray Springs
@@ -8220,7 +8224,7 @@ PainSound = sfx_spring
 Radius = 16*FRACUNIT
 Height = 32*FRACUNIT
 Damage = 6*FRACUNIT
-Flags = MF_SOLID|MF_SPRING|MF_NOGRAVITY
+Flags = MF_SOLID|MF_SPRING|MF_NOGRAVITY|MF_DONTENCOREMAP
 RaiseState = S_GHORIZ2
 
 Mobj MT_FOLLOWERHORN
@@ -8238,3 +8242,127 @@ SpawnHealth = 1000
 Radius = 16*FRACUNIT
 Height = 16*FRACUNIT
 Flags = MF_NOBLOCKMAP|MF_NOCLIP|MF_NOCLIPHEIGHT|MF_NOCLIPTHING|MF_NOGRAVITY|MF_SCENERY
+
+Mobj MT_NEOSPRING
+MapThingNum = 5050
+SpawnState = S_INVISIBLE
+SpawnHealth = 1000
+ReactionTime = 8
+PainChance = INT32_MAX
+PainSound = sfx_advsp
+Radius = 48*FRACUNIT
+Height = 32*FRACUNIT
+Flags = MF_SOLID|MF_SPRING|MF_DONTENCOREMAP
+RaiseState = S_NEOSPRING
+
+Mobj MT_NEODIAG
+MapThingNum = 5051
+SpawnState = S_INVISIBLE
+SpawnHealth = 1
+PainChance = INT32_MAX
+ReactionTime = 8
+PainSound = sfx_advsp
+Radius = 48*FRACUNIT
+Height = 56*FRACUNIT
+Flags = MF_SOLID|MF_SPRING|MF_DONTENCOREMAP
+RaiseState = S_NEOSPRING
+
+Mobj MT_NEOHORIZ
+MapThingNum = 5052
+SpawnState = S_INVISIBLE
+SpawnHealth = 1
+PainChance = INT32_MAX
+PainSound = sfx_advsp
+Radius = 48*FRACUNIT
+Height = 56*FRACUNIT
+Damage = 69*FRACUNIT
+Flags = MF_SOLID|MF_SPRING|MF_NOGRAVITY|MF_DONTENCOREMAP
+RaiseState = S_NEOSPRING
+
+Mobj MT_NEOSPRING_PART
+SpawnState = S_INVISIBLE
+SpawnHealth = 1
+Radius = 8*FRACUNIT
+Height = 8*FRACUNIT
+Flags = MF_NOCLIP|MF_NOCLIPHEIGHT|MF_NOGRAVITY|MF_SCENERY|MF_DONTENCOREMAP
+
+# Green Grove
+Mobj MT_GREENGROVETURRET
+MapThingNum = 5081
+SpawnState = S_GREENGROVETURRET
+SpawnHealth = 1000
+ReactionTime = 8
+Speed = 8
+Radius = 24*FRACUNIT
+Height = 102*FRACUNIT
+Mass = 16
+Flags = MF_SOLID|MF_NOGRAVITY|MF_DONTENCOREMAP
+
+Mobj MT_GREENGROVEBULLET
+MapThingNum = -1
+SpawnState = S_GREENGROVEBULLET
+SpawnHealth = 1000
+ReactionTime = 8
+Speed = 8
+Radius = 20*FRACUNIT
+Height = 19*FRACUNIT
+Mass = 16
+Flags = MF_SPECIAL|MF_NOCLIPHEIGHT|MF_NOGRAVITY|MF_DONTENCOREMAP
+
+Mobj MT_GREENGROVETREE
+MapThingNum = 5082
+SpawnState = S_GREENGROVETREE
+SpawnHealth = 1000
+ReactionTime = 8
+Speed = 8
+Radius = 11*FRACUNIT
+Height = 72*FRACUNIT
+Mass = 16
+Flags = MF_SOLID|MF_NOGRAVITY
+
+Mobj MT_GREENGROVEFLOWER
+MapThingNum = 5083
+SpawnState = S_INVISIBLE
+SpawnHealth = 1000
+ReactionTime = 8
+Speed = 8
+Radius = 2*FRACUNIT
+Height = 34*FRACUNIT
+Mass = 16
+Flags = MF_NOGRAVITY
+
+Mobj MT_GREENGROVEBUSH
+MapThingNum = 5085
+SpawnState = S_GREENGROVEBUSH
+SpawnHealth = 1000
+ReactionTime = 8
+Speed = 8
+Radius = 30*FRACUNIT
+Height = 56*FRACUNIT
+Mass = 16
+Flags = MF_NOGRAVITY
+
+# SRC Desert
+Mobj MT_SRCTREE2
+MapThingNum = 16920
+SpawnState = S_STATESRC2
+Radius = 32*FRACUNIT
+Height = 256*FRACUNIT
+Flags = MF_NOTHINK,MF_SOLID
+SpawnHealth = 1000
+
+Mobj MT_SRCTREE3
+MapThingNum = 16921
+SpawnState = S_STATESRC3
+Radius = 64*FRACUNIT
+Height = 32*FRACUNIT
+Flags = MF_NOTHINK,MF_NOGRAVITY
+SpawnHealth = 1000
+
+Mobj MT_SRCTREE4
+MapThingNum = 16922
+SpawnState = S_STATESRC4
+Radius = 32*FRACUNIT
+Height = 256*FRACUNIT
+Flags = MF_NOTHINK,MF_SOLID
+SpawnHealth = 1000
